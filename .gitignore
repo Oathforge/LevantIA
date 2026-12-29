@@ -1,0 +1,13 @@
+# Generated per run
+process/
+output/
+
+# Client documentation is not versioned with the tool
+source/*/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.codegraph/
+.claude/
+.omc/
